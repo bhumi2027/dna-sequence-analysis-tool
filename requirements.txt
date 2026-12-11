@@ -1,0 +1,8 @@
+gradio
+biopython
+pandas
+numpy
+matplotlib
+plotly
+openpyxl
+reportlab
